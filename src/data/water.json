@@ -1,0 +1,1448 @@
+{
+ "year": 2022,
+ "accessYear": 2025,
+ "unit": "million litres per day (MLD)",
+ "source": "data.gov.my / OpenDOSM, from SPAN and NRES. CC BY 4.0.",
+ "states": [
+  {
+   "name": "Johor",
+   "produced": 1837,
+   "billedDomestic": 867,
+   "billedNonDomestic": 536,
+   "lost": 434,
+   "lostShare": 0.2363,
+   "access": {
+    "year": 2025,
+    "overall": 99.9,
+    "rural": 99.8,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.2791
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.1675
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.1466
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.3404
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.3129
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.3133
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.3192
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.2981
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.3056
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.2659
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.2288
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.2258
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.2224
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.2596
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.2143
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.2117
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.2405
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.2392
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.2511
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.2363
+    }
+   ]
+  },
+  {
+   "name": "Kedah",
+   "produced": 1597,
+   "billedDomestic": 560,
+   "billedNonDomestic": 217,
+   "lost": 820,
+   "lostShare": 0.5135,
+   "access": {
+    "year": 2025,
+    "overall": 98.3,
+    "rural": 96.5,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.4591
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.4406
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.4293
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.45
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.4164
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.4494
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.4501
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.4399
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.4826
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.5054
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.5076
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.4634
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.4662
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.4673
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.4759
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.4848
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.4851
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.4842
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.5
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.5135
+    }
+   ]
+  },
+  {
+   "name": "Kelantan",
+   "produced": 517,
+   "billedDomestic": 162,
+   "billedNonDomestic": 77,
+   "lost": 278,
+   "lostShare": 0.5377,
+   "access": {
+    "year": 2025,
+    "overall": 73.0,
+    "rural": 80.8,
+    "urban": 65.2
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.4342
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.4836
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.4291
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.4441
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.4848
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.4927
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.484
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.5252
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.5558
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.5369
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.5302
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.4944
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.489
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.4926
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.4926
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.4929
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.507
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.5168
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.5258
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.5377
+    }
+   ]
+  },
+  {
+   "name": "Malaysia",
+   "produced": 18828,
+   "billedDomestic": 7353,
+   "billedNonDomestic": 4553,
+   "lost": 6922,
+   "lostShare": 0.3676,
+   "access": {
+    "year": 2024,
+    "overall": 95.3,
+    "rural": 93.2,
+    "urban": 97.4
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.3958
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.377
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.3637
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.3741
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.3703
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.3693
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.3664
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.3641
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.3708
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.365
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.3642
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.3546
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.3536
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.3597
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.3589
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.359
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.3519
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.3598
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.3557
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.3676
+    }
+   ]
+  },
+  {
+   "name": "Melaka",
+   "produced": 649,
+   "billedDomestic": 228,
+   "billedNonDomestic": 205,
+   "lost": 216,
+   "lostShare": 0.3328,
+   "access": {
+    "year": 2025,
+    "overall": 100.0,
+    "rural": 100.0,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.2107
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.3333
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.3133
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.2697
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.2968
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.2991
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.298
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.2619
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.2505
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.2427
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.23
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.2932
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.2524
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.2059
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.1949
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.2121
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.2119
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.301
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.3134
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.3328
+    }
+   ]
+  },
+  {
+   "name": "Negeri Sembilan",
+   "produced": 848,
+   "billedDomestic": 307,
+   "billedNonDomestic": 231,
+   "lost": 310,
+   "lostShare": 0.3656,
+   "access": {
+    "year": 2025,
+    "overall": 99.9,
+    "rural": 99.8,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.5174
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.5455
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.5296
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.6005
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.5391
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.5053
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.4917
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.4351
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.4461
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.4027
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.3641
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.3602
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.3444
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.3325
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.3268
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.3192
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.3138
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.3208
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.3231
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.3656
+    }
+   ]
+  },
+  {
+   "name": "Pahang",
+   "produced": 1337,
+   "billedDomestic": 385,
+   "billedNonDomestic": 280,
+   "lost": 672,
+   "lostShare": 0.5026,
+   "access": {
+    "year": 2025,
+    "overall": 98.0,
+    "rural": 96.0,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.4545
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.4905
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.4965
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.465
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.5371
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.529
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.5989
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.5528
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.5626
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.5445
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.5268
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.5316
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.5288
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.4779
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.4743
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.4914
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.4749
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.5028
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.4926
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.5026
+    }
+   ]
+  },
+  {
+   "name": "Perak",
+   "produced": 1418,
+   "billedDomestic": 699,
+   "billedNonDomestic": 289,
+   "lost": 430,
+   "lostShare": 0.3032,
+   "access": {
+    "year": 2025,
+    "overall": 99.6,
+    "rural": 99.2,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.3311
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.2921
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.3068
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.3063
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.3001
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.3116
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.307
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.2944
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.3039
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.2996
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.3128
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.2982
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.3189
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.3037
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.309
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.3001
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.2948
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.3017
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.3009
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.3032
+    }
+   ]
+  },
+  {
+   "name": "Perlis",
+   "produced": 243,
+   "billedDomestic": 80,
+   "billedNonDomestic": 18,
+   "lost": 145,
+   "lostShare": 0.5967,
+   "access": {
+    "year": 2025,
+    "overall": 99.5,
+    "rural": 99.0,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.413
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.3333
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.3587
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.3579
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.3402
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.4167
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.4495
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.5102
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.6178
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.6825
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.6117
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.5385
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.5636
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.6049
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.6096
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.6154
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.6349
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.6296
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.6144
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.5967
+    }
+   ]
+  },
+  {
+   "name": "Pulau Pinang",
+   "produced": 1178,
+   "billedDomestic": 534,
+   "billedNonDomestic": 334,
+   "lost": 310,
+   "lostShare": 0.2632,
+   "access": {
+    "year": 2025,
+    "overall": 99.9,
+    "rural": 99.8,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.1937
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.2025
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.1929
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.1869
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.1676
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.1696
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.1906
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.1818
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.184
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.1743
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.1822
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.1829
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.1992
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.2154
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.2193
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.2171
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.2296
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.2356
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.2362
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.2632
+    }
+   ]
+  },
+  {
+   "name": "Sabah",
+   "produced": 1404,
+   "billedDomestic": 394,
+   "billedNonDomestic": 238,
+   "lost": 772,
+   "lostShare": 0.5499,
+   "access": {
+    "year": 2024,
+    "overall": 85.4,
+    "rural": 70.0,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.6544
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.5747
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.573
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.5693
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.5622
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.5561
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.4937
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.5736
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.5096
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.4986
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.5318
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.5167
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.5509
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.52
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.5385
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.5276
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.5313
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.5929
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.5238
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.5499
+    }
+   ]
+  },
+  {
+   "name": "Sarawak",
+   "produced": 1881,
+   "billedDomestic": 602,
+   "billedNonDomestic": 463,
+   "lost": 816,
+   "lostShare": 0.4338,
+   "access": {
+    "year": 2024,
+    "overall": 85.4,
+    "rural": 70.0,
+    "urban": 99.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.298
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.2513
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.2687
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.2273
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.2989
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.2939
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.2956
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.2908
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.3056
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.3062
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.321
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.3182
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.3328
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.414
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.417
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.4486
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.4125
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.4117
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.4233
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.4338
+    }
+   ]
+  },
+  {
+   "name": "Selangor",
+   "produced": 5116,
+   "billedDomestic": 2230,
+   "billedNonDomestic": 1459,
+   "lost": 1427,
+   "lostShare": 0.2789,
+   "access": {
+    "year": 2025,
+    "overall": 99.8,
+    "rural": 99.5,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.4389
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.4155
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.3841
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.3665
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.3474
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.3397
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.325
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.3244
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.3271
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.3308
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.3449
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.3367
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.3202
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.3304
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.3302
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.3171
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.2962
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.2857
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.276
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.2789
+    }
+   ]
+  },
+  {
+   "name": "Terengganu",
+   "produced": 720,
+   "billedDomestic": 286,
+   "billedNonDomestic": 173,
+   "lost": 261,
+   "lostShare": 0.3625,
+   "access": {
+    "year": 2025,
+    "overall": 96.0,
+    "rural": 92.9,
+    "urban": 99.1
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.292
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.3233
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.3467
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.3355
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.3867
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.3803
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.3774
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.4069
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.3806
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.3756
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.3306
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.2977
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.2902
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.3125
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.3339
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.3238
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.3006
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.3135
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.2942
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.3625
+    }
+   ]
+  },
+  {
+   "name": "W.P. Labuan",
+   "produced": 83,
+   "billedDomestic": 19,
+   "billedNonDomestic": 33,
+   "lost": 31,
+   "lostShare": 0.3735,
+   "access": {
+    "year": 2025,
+    "overall": 100.0,
+    "rural": 100.0,
+    "urban": 100.0
+   },
+   "trend": [
+    {
+     "year": 2003,
+     "lostShare": 0.2647
+    },
+    {
+     "year": 2004,
+     "lostShare": 0.2571
+    },
+    {
+     "year": 2005,
+     "lostShare": 0.2432
+    },
+    {
+     "year": 2006,
+     "lostShare": 0.2286
+    },
+    {
+     "year": 2007,
+     "lostShare": 0.3696
+    },
+    {
+     "year": 2008,
+     "lostShare": 0.3404
+    },
+    {
+     "year": 2009,
+     "lostShare": 0.25
+    },
+    {
+     "year": 2010,
+     "lostShare": 0.2449
+    },
+    {
+     "year": 2011,
+     "lostShare": 0.2407
+    },
+    {
+     "year": 2012,
+     "lostShare": 0.2203
+    },
+    {
+     "year": 2013,
+     "lostShare": 0.2656
+    },
+    {
+     "year": 2014,
+     "lostShare": 0.3043
+    },
+    {
+     "year": 2015,
+     "lostShare": 0.3288
+    },
+    {
+     "year": 2016,
+     "lostShare": 0.3056
+    },
+    {
+     "year": 2017,
+     "lostShare": 0.3239
+    },
+    {
+     "year": 2018,
+     "lostShare": 0.3108
+    },
+    {
+     "year": 2019,
+     "lostShare": 0.2895
+    },
+    {
+     "year": 2020,
+     "lostShare": 0.3049
+    },
+    {
+     "year": 2021,
+     "lostShare": 0.381
+    },
+    {
+     "year": 2022,
+     "lostShare": 0.3735
+    }
+   ]
+  }
+ ]
+}
