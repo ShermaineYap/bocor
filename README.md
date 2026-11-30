@@ -2,6 +2,8 @@
 
 **Malaysia loses over a third of its treated water before anyone pays for it. Bocor shows where, and helps you find the leak in your own home.**
 
+**Live:** https://bocor-one.vercel.app
+
 Built for the Acodemic × KeebsforWater Global SDG Hackathon (2026). UN SDG 6, target 6.4 (water-use efficiency).
 
 ## What it does
